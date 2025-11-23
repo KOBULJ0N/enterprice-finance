@@ -1,0 +1,57 @@
+{
+    "Navigation": {
+        "home": "Bosh sahifa",
+        "about": "Biz haqimizda",
+        "services": "Xizmatlar",
+        "products": "Mahsulotlar",
+        "team": "Jamoa",
+        "contact": "Aloqa"
+    },
+    "Hero": {
+        "headline": "Mahalliy aholi va kichik biznes uchun shariatga mos moliyaviy yechimlar.",
+        "subheadline": "Aholini qo‘llab-quvvatlash va mahalliy iqtisodiy o‘sishga hissa qo‘shishga qaratilgan shaffof, adolatli va mas’uliyatli islomiy moliyalashtirish.",
+        "registrationBadge": "Rasmiy ro‘yxatdan o‘tish: 12 Mart 2025",
+        "shariaBadge": "Shariat kengashi tasdig‘i: 16 Aprel 2025",
+        "contactBtn": "Biz bilan bog‘laning",
+        "servicesBtn": "Xizmatlarimizni ko‘rish"
+    },
+    "About": {
+        "title": "EnterPrice Finance haqida",
+        "description": "EnterPrice Finance — O‘zbekiston Respublikasida ro‘yxatdan o‘tgan va islomiy moliya tamoyillari asosida faoliyat yurituvchi mikromoliya tashkilotidir. Bizning maqsad — aholiga va kichik biznesga halol, shaffof va adolatli moliyaviy xizmatlarni taqdim etish.",
+        "timelineTitle": "Bizning yo‘limiz"
+    },
+    "Services": {
+        "title": "Xizmatlarimiz",
+        "murabahaTitle": "Murabaha",
+        "murabahaDesc": "Murabaha — tashkilot mijoz uchun zarur bo‘lgan tovarni oldindan xarid qilib, kelishilgan ustama asosida bo‘lib-bo‘lib sotish usuli. Narx va to‘lov shartlari oldindan aniq belgilanadi.",
+        "ijaraTitle": "Ijara (Lizing)",
+        "ijaraDesc": "Ijara — tashkilot aktivni xarid qilib, mijozga ijara (lizing) asosida taqdim etadi. Muddat tugagach, aktiv mijozga o‘tadi.",
+        "musharakahTitle": "Mushoraka",
+        "musharakahDesc": "Mushoraka — barcha ishtirokchilar kapital qo‘shadigan, foyda va zarar kelishilgan ulushlarda taqsimlanadigan hamkorlik asosidagi moliyalashtirish.",
+        "mudarabahTitle": "Muzoraba",
+        "mudarabahDesc": "Muzoraba — tashkilot kapitalni taqdim etadi, mijoz esa biznesni boshqaradi. Foyda kelishilgan ulushlarda taqsimlanadi."
+    },
+    "Team": {
+        "title": "Bizning jamoa",
+        "qudratbekRole": "Moliyalashtirish bo‘yicha mutaxassis",
+        "qudratbekDesc": "Murabaha, Ijara, Mushoraka va Muzoraba bo‘yicha baholash va tuzish eksperti. Toshkent Davlat Iqtisodiyot Universiteti (Moliyaviy texnologiyalar) bitiruvchisi.",
+        "azamxonRole": "Monitoring bo‘yicha mutaxassis",
+        "azamxonDesc": "1997 yildan beri bank sohasida tajribaga ega. Kredit tahlili, monitoring va risklarni baholash bo‘yicha mutaxassis.",
+        "directorRole": "Ijrochi direktor",
+        "directorDesc": "Tashkiliy strategiya, operatsiyalar va shariatga mos moliyaviy rivojlanish uchun mas’ul."
+    },
+    "Contact": {
+        "title": "Biz bilan bog‘laning",
+        "name": "To‘liq ismingiz",
+        "phone": "Telefon raqamingiz",
+        "email": "Elektron pochta",
+        "message": "Xabar",
+        "productInterest": "Qiziqtirgan mahsulot",
+        "submit": "Xabarni yuborish",
+        "success": "Xabar muvaffaqiyatli yuborildi!",
+        "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko‘ring."
+    },
+    "Footer": {
+        "rights": "Barcha huquqlar himoyalangan."
+    }
+}

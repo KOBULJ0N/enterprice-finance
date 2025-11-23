@@ -1,0 +1,57 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "team": "Team",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "headline": "Sharia-compliant microfinance solutions for individuals and small businesses.",
+    "subheadline": "Transparent, fair, and responsibility-based Islamic financing built to empower people and support local economic growth.",
+    "registrationBadge": "Official Registration: 12 March 2025",
+    "shariaBadge": "Sharia Approval: 16 April 2025",
+    "contactBtn": "Contact Us",
+    "servicesBtn": "View Our Services"
+  },
+  "About": {
+    "title": "About EnterPrice Finance",
+    "description": "EnterPrice Finance is a licensed microfinance organization operating fully under Islamic financial principles. We serve individuals and entrepreneurs through transparent, Sharia-compliant financing models such as Murabaha, Ijara, Musharakah, and Mudarabah.\n\nOur goal is to make ethical finance accessible, fair, and supportive of long-term economic well-being.",
+    "timelineTitle": "Our Journey"
+  },
+  "Services": {
+    "title": "Our Services",
+    "murabahaTitle": "Murabaha",
+    "murabahaDesc": "A cost-plus financing model where EnterPrice Finance purchases the requested goods on behalf of the client and sells them back at a pre-agreed markup. The price, schedule, and terms are fully transparent with no hidden fees.",
+    "ijaraTitle": "Ijara (Leasing)",
+    "ijaraDesc": "EnterPrice Finance acquires an asset and leases it to the client with monthly payments. Ownership is transferred to the client after full completion of the lease term.",
+    "musharakahTitle": "Musharakah",
+    "musharakahDesc": "A partnership-based contract where both EnterPrice Finance and the client contribute capital to a business and share profit or loss based on pre-agreed ratios. The client manages operations while EnterPrice Finance acts as a monitoring partner.",
+    "mudarabahTitle": "Mudarabah",
+    "mudarabahDesc": "A trust-based financing structure where EnterPrice Finance provides the capital and the client manages the business. Profits are shared per agreed ratios; capital loss is borne by the financier unless caused by negligence or misconduct."
+  },
+  "Team": {
+    "title": "Our Team",
+    "qudratbekRole": "Financing Specialist",
+    "qudratbekDesc": "Expert in Murabaha, Ijara, Musharakah, and Mudarabah evaluation and structuring. Graduate of Tashkent State University of Economics (Financial Technologies).",
+    "azamxonRole": "Monitoring Specialist",
+    "azamxonDesc": "Banking experience since 1997. Specializes in credit analysis, monitoring, and risk evaluation.",
+    "directorRole": "Executive Director",
+    "directorDesc": "Responsible for organizational strategy, operations, and Sharia-compliant financial development."
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "message": "Message",
+    "productInterest": "Product Interest",
+    "submit": "Send Message",
+    "success": "Message sent successfully!",
+    "error": "Something went wrong. Please try again."
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  }
+}
