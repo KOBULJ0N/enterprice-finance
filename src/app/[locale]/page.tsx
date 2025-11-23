@@ -36,16 +36,16 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-white dark:bg-black-main transition-colors duration-300">
       <Header />
       <main className="flex-grow">
         <Hero />
 
-        <section className="py-20 bg-gray-50">
+        <section className="py-20 bg-gray-50 dark:bg-black-secondary transition-colors duration-300">
           <div className="container-custom">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold font-heading text-black-main mb-4">{t('title')}</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
+              <h2 className="text-3xl font-bold font-heading text-black-main dark:text-white mb-4">{t('title')}</h2>
+              <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
                 Explore our range of Sharia-compliant financial products designed to help you grow.
               </p>
             </div>

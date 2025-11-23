@@ -35,13 +35,13 @@ export default function Services() {
     ];
 
     return (
-        <div className="min-h-screen flex flex-col">
+        <div className="min-h-screen flex flex-col bg-white dark:bg-black-main transition-colors duration-300">
             <Header />
-            <main className="flex-grow bg-gray-50">
+            <main className="flex-grow bg-gray-50 dark:bg-black-secondary transition-colors duration-300">
                 <div className="container-custom py-16">
                     <div className="text-center mb-16">
-                        <h1 className="text-4xl font-bold font-heading text-black-main mb-4">{t('title')}</h1>
-                        <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+                        <h1 className="text-4xl font-bold font-heading text-black-main dark:text-white mb-4">{t('title')}</h1>
+                        <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
                             Transparent, Sharia-compliant financing solutions tailored to your needs.
                         </p>
                     </div>
